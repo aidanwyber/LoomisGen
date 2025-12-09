@@ -4,6 +4,7 @@ import type { Plugin } from '../types';
 import { COLUMN } from '../gui/components/groups/Group';
 
 const resolutionPresets: string[] = [
+	'SQUARE: 1600 x 2000',
 	'Full-HD (1080p) LANG_PORTRAIT: 1080 x 1920',
 	'Full-HD (1080p) LANG_LANDSCAPE: 1920 x 1080',
 	'4K-Ultra-HD (2160p): 3840 x 2160',
